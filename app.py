@@ -595,6 +595,7 @@ html_how_to_use_extractor = """
         </li>
     </ol>
     <p><strong>Tip:</strong> For best results, ensure your prescription image is clear, well-lit, and shows all medicine names clearly.</p>
+    <p><strong>Tip 2:</strong> Please wait for few seconds for results.</p>
 </div>
 """
 
@@ -668,7 +669,7 @@ with gr.Blocks(css=custom_css, title="Medicine Assistant") as app:
                 with gr.Column(scale=1):
                     with gr.Row():
                         recommend_from_extract_btn = gr.Button(
-                            "Get Recommendations for First Medicine", 
+                            "Get Recommendations (Tab) for First Medicine", 
                             elem_classes=["secondary-btn"]
                         )
                     with gr.Row():
