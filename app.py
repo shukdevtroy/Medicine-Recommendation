@@ -194,10 +194,11 @@ with gr.Blocks(title="Medicine Assistant") as app:
     )
     
     # Create a file input for CSV that can be shared between tabs
+    # Fixed the 'type' parameter to use 'filepath' instead of 'file'
     csv_file_input = gr.File(
         label="Upload Medicine CSV (Optional)", 
         file_types=[".csv"],
-        type="file"
+        type="filepath"  # Changed from 'file' to 'filepath'
     )
     gr.Markdown("If no CSV is uploaded, the app will use the default 'medicine_dataset.csv' file.")
     
@@ -225,7 +226,7 @@ with gr.Blocks(title="Medicine Assistant") as app:
             
             recommend_from_extract_btn.click(
                 fn=send_medicine_to_recommender,
-                inputs=[api_key_input, extracted_output, csv_file_input],  # Now correctly passing the csv_file_input
+                inputs=[api_key_input, extracted_output, csv_file_input],
                 outputs=recommendation_from_extract_output
             )
             
@@ -259,7 +260,7 @@ with gr.Blocks(title="Medicine Assistant") as app:
             
             submit_btn.click(
                 recommend_medicine,
-                inputs=[api_key_input, medicine_name, csv_file_input],  # Using the shared csv_file_input
+                inputs=[api_key_input, medicine_name, csv_file_input],
                 outputs=recommendation_output
             )
 
