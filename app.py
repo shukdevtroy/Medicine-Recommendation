@@ -673,7 +673,7 @@ with gr.Blocks(css=custom_css, title="Medicine Assistant") as app:
                         )
                     with gr.Row():
                         analyze_full_btn = gr.Button(
-                            "Analyze Full Prescription", 
+                            "Analyze Full Prescription (Full Analysis Tab)", 
                             elem_classes=["accent-btn"]
                         )
                 
