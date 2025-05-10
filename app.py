@@ -378,6 +378,7 @@ body {
 /* Tab Styling */
 .custom-tabs .tabs {
     border-bottom: 2px solid #eee !important;
+    margin-top: -250px;
 }
 
 .custom-tabs .tab-nav button {
